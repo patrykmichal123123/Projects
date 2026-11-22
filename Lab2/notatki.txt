@@ -1,0 +1,35 @@
+patrykmichalraspberry@patrykmichalraspberry:~/Projects $  source /home/patrykmichalraspberry/Projects/.venv/bin/activate
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git init
+Reinitialized existing Git repository in /home/patrykmichalraspberry/Projects/.git/
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git config --global user.name "s109612@student.po.edu.pl"
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git config --global user.name "patrykmichalraspberry"
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git config --global user.email "s109612@student.po.edu.pl"
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git branch -M main
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git remote add origin https://github.com/patrykmichal123123/Projects.git
+error: remote origin already exists.
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git remote remove origin
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git remote -v
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git remote add origin https://github.com/patrykmichal123123/Projects.git
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git add .
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git commit -m "Pierwszy (drugi) commit"
+On branch main
+nothing to commit, working tree clean
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git push -u origin main
+To https://github.com/patrykmichal123123/Projects.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/patrykmichal123123/Projects.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git push -u origin main
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (6/6), 493 bytes | 493.00 KiB/s, done.
+Total 6 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/patrykmichal123123/Projects.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.

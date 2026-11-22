@@ -18,3 +18,24 @@ Ciepło
 2
 1
 Start!
+
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git add Lab3
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git commit -m "Dodanie Lab 3"
+[main af6314d] Dodanie Lab 3
+ 9 files changed, 101 insertions(+)
+ create mode 100644 Lab3/Zadanie3_1.py
+ create mode 100644 Lab3/Zadanie3_10.py
+ create mode 100644 Lab3/Zadanie3_2.py
+ create mode 100644 Lab3/Zadanie3_3.py
+ create mode 100644 Lab3/Zadanie3_4.py
+ create mode 100644 Lab3/Zadanie3_5.py
+ create mode 100644 Lab3/Zadanie3_7.py
+ create mode 100644 Lab3/Zadanie3_8_9.py
+ create mode 100644 Lab3/notatki.txt
+(.venv) patrykmichalraspberry@patrykmichalraspberry:~/Projects $ git push
+Enumerating objects: 13, done.
+Counting objects: 100% (13/13), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (11/11), done.
+Writing objects: 100% (12/12), 1.53 KiB | 1.53 MiB/s, done.
+Total 12 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
